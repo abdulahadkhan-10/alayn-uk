@@ -18,12 +18,12 @@ jobs:
           script: |
             set -e
             echo "==> Updating frontend repository..."
-            cd /opt/apps/projects/ALAYN/frontend
+            cd /opt/apps/projects/ALAYN-UK/frontend
             git pull origin main
 
             echo "==> Building and deploying frontend container..."
-            cd /opt/apps/projects/ALAYN
-            docker compose up -d --build alayn-frontend
+            cd /opt/apps/projects/ALAYN-UK
+            docker compose up -d --build alaynai-frontend
 
             echo "==> Cleaning up unused Docker images..."
             docker image prune -f
