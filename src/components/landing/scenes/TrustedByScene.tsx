@@ -13,6 +13,8 @@ const CLIENTS = [
   { name: "The Meatt Boys", logo: "/meatboys.jpeg", subtitle: "Burgers & Grills" },
   { name: "MúrAbba", logo: "/murabba.jpeg", subtitle: "Luxury Café" },
   { name: "Abb's Corner", logo: "/abbcorner.png", subtitle: "Burgers & Fries" },
+  { name: "Gully Bites", logo: "/gullybites.webp", subtitle: "Smash Burgers & Wraps" },
+  { name: "Bowl Bite's", logo: "/bowlbites.jpg", subtitle: "Desserts & Shakes" },
 ];
 
 export default function TrustedByScene() {
@@ -71,7 +73,10 @@ export default function TrustedByScene() {
             <motion.div 
               key={`client-${idx}`} 
               whileHover={{ y: -4, transition: { duration: 0.2, ease: "easeOut" } }}
-              className="relative w-full max-w-[320px] mx-auto group"
+              // A lone card on the last row sits in the middle instead of the first column
+              className={`relative w-full max-w-[320px] mx-auto group ${
+                idx === CLIENTS.length - 1 && CLIENTS.length % 2 === 1 ? "sm:col-span-2 lg:col-span-1" : ""
+              } ${idx === CLIENTS.length - 1 && CLIENTS.length % 3 === 1 ? "lg:col-start-2" : ""}`}
             >
               {/* Double bezel container effect */}
               <div className="absolute inset-0 bg-gradient-to-b from-white to-slate-50 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-200/60" />
