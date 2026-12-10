@@ -14,7 +14,7 @@ const CLIENTS = [
   { name: "MúrAbba", logo: "/murabba.jpeg", subtitle: "Luxury Café" },
   { name: "Abb's Corner", logo: "/abbcorner.png", subtitle: "Burgers & Fries" },
   { name: "Gully Bites", logo: "/gullybites.webp", subtitle: "Smash Burgers & Wraps" },
-  { name: "Bowl Bite's", logo: "/bowlbites.jpg", subtitle: "Desserts & Shakes" },
+  { name: "Bowl Bite's", logo: "/bowlbites.png", subtitle: "Desserts & Shakes" },
 ];
 
 export default function TrustedByScene() {
